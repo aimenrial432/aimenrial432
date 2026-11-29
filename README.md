@@ -38,7 +38,7 @@ My approach combines multi-platform operational stability (**Windows Server / Li
 ### 📌 Featured Projects & Labs
 
 - 🖥️ **[sysadmin-infra-labs](https://github.com/aimenrial432/sysadmin-infra-labs)** *(Systems / Networking / Cloud / Hardening  — 🚧 Working On)*  
-  Collection of reproducible labs and technical *runbooks* covering Linux server hardening, SSH/UFW access control, Bash automation, and automated local AWS cloud environments using Docker Compose and LocalStack.
+  Modular engineering portfolio of reproducible infrastructure labs, defensive security (Blue Team) tooling, and cloud automation workflows covering Linux hardening, emulated AWS architectures (`LocalStack` & `Docker`), and operational scripting (`Python` & `Bash`).
 
 - ☁️ **[sysadmin-cloud-handbook](https://github.com/aimenrial432/sysadmin-cloud-handbook)** *(AWS Cloud / Architecture — 🚧 Working On)*  
   Structured study repository, architectural diagrams, IAM policy templates, and AWS CLI lab notes aligned with the **AWS Certified Solutions Architect – Associate (SAA-C03)** certification path.
